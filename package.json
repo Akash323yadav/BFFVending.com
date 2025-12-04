@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "homepage": "https://akash323yadav.github.io/BFFVending.in/",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
